@@ -1,0 +1,290 @@
+# Python
+@ Collections
+list|Which ordered, mutable built-in sequence uses square brackets?
+tuple|Which immutable sequence is created by the expression (1, 2)?
+set|Which built-in collection removes duplicates without storing key-value pairs?
+dict;dictionary|Which built-in type stores values under unique keys and uses curly braces with colons?
+append|Which list method adds its argument as one item at the end?
+pop|Which list method removes and returns the last element when called without arguments?
+@ Functions
+def|Which keyword starts a named function definition?
+return|Which keyword sends a result back to the caller?
+lambda|Which keyword defines an anonymous function expression?
+yield|Which keyword emits a value and suspends a generator?
+len|Which built-in function counts the items in a sequence?
+range|Which built-in creates an immutable integer sequence from a start, stop and step?
+@ Control flow
+break|Which statement immediately exits the innermost loop?
+continue|Which statement skips to the next loop iteration?
+pass|Which keyword serves as an empty statement in a required block?
+elif|Which keyword tests another condition after an if condition fails?
+except|Which keyword starts a block that handles an exception?
+finally|Which clause runs cleanup whether an exception occurs or not?
+@ Output
+3|What does len("MCA") return?
+4|What does 17 // 4 evaluate to?
+2|What is 14 % 4?
+8|What is 2 ** 3?
+0|What does len([]) return?
+5|What does sum([2, 3]) return?
+# Java
+@ Objects
+class|Which keyword declares a new class type?
+new|Which keyword allocates an instance using a constructor?
+this|Which keyword refers to the current object?
+super|Which keyword is used to call the parent constructor as the first statement in a typical constructor?
+extends|Which keyword makes one class inherit another class?
+implements|Which keyword connects a class to an interface it promises to fulfil?
+@ Modifiers
+private|Which access modifier restricts a field to its enclosing top-level class and nested classes?
+public|Which access modifier allows access from any package when the declaring type is accessible?
+protected|Which access modifier adds subclass access outside the package to package-level access?
+final|Which modifier prevents a class from being subclassed?
+static|Which modifier makes a field belong to the class rather than each instance?
+abstract|Which class modifier prevents direct instantiation and allows methods without bodies?
+@ Types
+int|Which signed 32-bit primitive stores whole numbers?
+long|Which signed 64-bit primitive stores whole numbers?
+boolean|Which primitive represents true and false?
+double|Which 64-bit primitive stores floating-point numbers?
+char|Which primitive represents one UTF-16 code unit?
+byte|Which signed 8-bit primitive ranges from -128 to 127?
+@ Core concepts
+overloading;method overloading|What is defining methods with the same name but different parameter lists called?
+overriding;method overriding|What is supplying a new implementation of an inherited instance method with the same signature called?
+encapsulation|Which OOP concept bundles data with behaviour and restricts direct access to state?
+catch|Which keyword introduces an exception handler after try?
+throw|Which keyword explicitly raises an exception object?
+throws|Which keyword lists possible exceptions in a method declaration?
+# Web Development
+@ HTML
+a;anchor|Which HTML tag creates a hyperlink with an href attribute?
+img|Which HTML element displays an image using src?
+nav|Which semantic element groups major navigation links?
+form|Which HTML element groups controls for submission to a server?
+label|Which element gives a form control a caption using the for attribute?
+ol|Which HTML element creates a numbered list by default?
+@ CSS
+padding|Which box model property sets the space between content and border?
+margin|Which CSS property sets the space outside a border?
+color|Which CSS property changes the foreground text colour?
+display|Which property takes values such as flex and grid?
+gap|Which property sets gutters between grid items in both directions?
+border-radius|Which property rounds the corners of an element?
+@ JavaScript
+map|Which array method returns a new array by transforming every element?
+filter|Which array method returns all elements matching a predicate?
+reduce|Which array method combines elements using an accumulator?
+find|Which array method returns the first element satisfying a predicate?
+push|Which array method appends items and returns the new length?
+pop|Which array method removes and returns the last element?
+@ React
+useState|Which React hook returns a state value and its setter?
+useEffect|Which React hook synchronises a component with an external system after rendering?
+useRef|Which hook holds a mutable current value across renders without triggering a render when it changes?
+key|Which special prop helps React identify siblings in a mapped list?
+props|What are read-only inputs passed from parent to child components called?
+JSX|Which syntax extension lets you write HTML-like markup in JavaScript?
+# SQL
+@ Queries
+SELECT|Which statement retrieves rows from a table?
+UPDATE|Which statement changes existing rows using SET?
+INSERT;INSERT INTO|Which statement adds new rows to a table?
+DELETE;DELETE FROM|Which statement removes matching rows using WHERE?
+DROP;DROP TABLE|Which command permanently removes a table definition?
+ALTER TABLE;ALTER|Which command changes the definition of an existing table?
+@ Clauses
+WHERE|Which clause filters input rows before grouping?
+HAVING|Which clause filters groups using an aggregate condition?
+ORDER BY|Which clause sorts the query result?
+GROUP BY|Which clause groups rows before calculating per-category totals?
+DISTINCT|Which keyword removes duplicate rows from a SELECT result?
+LIMIT|Which PostgreSQL clause caps the number of rows returned with a single number?
+@ Aggregation
+COUNT;COUNT(*)|Which aggregate function with a star argument counts all rows?
+AVG;average|Which SQL aggregate computes the arithmetic mean of non-null values?
+MAX|Which aggregate returns the greatest non-null value?
+MIN|Which aggregate returns the smallest non-null value?
+SUM|Which aggregate adds numeric values?
+COALESCE|Which SQL function returns the first non-null argument?
+@ Joins and keys
+INNER JOIN;INNER|Which join keeps only matching rows from both sides?
+LEFT JOIN;LEFT OUTER JOIN;LEFT|Which join preserves all left rows and only matching right rows?
+RIGHT JOIN;RIGHT OUTER JOIN;RIGHT|Which join preserves all right rows and only matching left rows?
+CROSS JOIN;CROSS|Which join forms every possible pair of rows?
+PRIMARY KEY|Which single named constraint defines the main unique and non-null identifier of a row?
+FOREIGN KEY|Which constraint establishes a reference to a key in a related table?
+# Backend
+@ HTTP methods
+GET|Which HTTP method normally retrieves the representation of a resource?
+POST|Which HTTP method commonly submits a new item to a collection for the server to assign an ID?
+PUT|Which HTTP method typically replaces a complete resource at a known URL?
+PATCH|Which HTTP method applies partial changes to a resource?
+DELETE|Which HTTP method requests removal of a resource?
+HEAD|Which HTTP method returns the headers of a GET response without its body?
+@ HTTP status
+200|Which numeric HTTP status means OK?
+201|Which numeric HTTP status means Created?
+400|Which numeric HTTP status means Bad Request?
+401|Which numeric HTTP status means Unauthorized because valid authentication is missing?
+403|Which numeric HTTP status means Forbidden?
+404|Which numeric HTTP status means Not Found?
+@ Services
+middleware|What do Express developers call functions in the request and response chain that can call next()?
+router;express router|Which Express object groups routes under a common path?
+cache;caching|What is temporary storage used to serve frequently requested data faster called?
+queue;message queue|Which FIFO structure holds jobs waiting for a background worker?
+load balancer|Which component distributes incoming requests across multiple server instances?
+database index;index|Which database structure speeds up lookups on selected columns at the cost of additional writes?
+@ API concepts
+authentication|Which process checks who a user is?
+authorization;authorisation|Which process checks whether an identified user may perform an action?
+validation;input validation|Which process checks incoming data against expected types and constraints?
+pagination|Which technique divides a large result into smaller pages?
+JSON|Which common text data format represents objects using braces and quoted keys?
+serialization;serialisation|What is converting an in-memory object into a format suitable for transmission called?
+# Git
+@ Local work
+git init;init|Which Git command creates a new repository in the current folder?
+git clone;clone|Which Git command creates a local copy of a remote repository?
+git add;add|Which Git command stages selected changes?
+git commit;commit|Which Git command records a snapshot of staged changes?
+git status;status|Which Git command summarises the working tree and staged changes?
+git diff;diff|Which Git command shows unstaged line changes by default?
+@ Collaboration
+git fetch;fetch|Which Git command downloads remote updates without integrating them into the current branch?
+git pull;pull|Which Git command fetches and then integrates remote changes?
+git push;push|Which Git command publishes local branch commits to a remote?
+git merge;merge|Which Git command combines another branch into the current branch without replaying each commit?
+git rebase;rebase|Which Git command replays commits on a new base?
+git switch;switch;git checkout;checkout|Which dedicated Git command changes the currently checked out branch?
+@ History
+git log;log|Which Git command lists the commit history?
+git show;show|Which Git command displays a specific commit with its patch by default?
+git blame;blame|Which Git command identifies the last commit to modify each line of a file?
+git revert;revert|Which Git command makes a new commit reversing the effect of a previous one?
+git stash;stash|Which Git command temporarily sets aside uncommitted tracked changes?
+git tag;tag|Which Git command creates a named reference for a release?
+@ Concepts
+HEAD|Which Git reference normally points to the currently checked out branch?
+origin|What is the default name for the remote created by git clone?
+.gitignore;gitignore|Which repository file typically lists untracked file patterns to ignore?
+index;staging area;stage|What is the Git staging area also called?
+merge conflict;conflict|What is the situation called when Git cannot automatically reconcile competing edits?
+branch|What is a movable named pointer to a line of commits called?
+# DSA
+@ Data structures
+stack|Which linear structure follows last in, first out?
+queue|Which basic linear structure follows first in, first out?
+deque;double ended queue|Which double-ended structure supports insertion and removal at both ends?
+linked list;singly linked list|Which linear structure stores each item in a node with a reference to its successor?
+hash table;hash map;hashmap|Which structure maps keys to buckets using a hash function?
+trie;prefix tree|Which tree structure stores strings by shared prefixes?
+@ Searching and sorting
+binary search|Which search algorithm repeatedly halves a sorted search interval?
+linear search;sequential search|Which search scans elements one after another?
+bubble sort|Which sort repeatedly compares neighbours and moves a large value to the end of each pass?
+selection sort|Which sort repeatedly selects the minimum and swaps it into the next position?
+insertion sort|Which sort shifts larger values to insert the next element into a sorted prefix?
+merge sort|Which divide-and-conquer sort recursively sorts halves and then combines them in order?
+@ Complexity
+O(1);constant;constant time|What is the time complexity of accessing an array element by a valid index?
+O(log n);O(log2 n);logarithmic|What is the worst-case time complexity of binary search on a sorted array?
+O(n);linear;linear time|What is the worst-case time complexity of searching an unsorted array linearly?
+O(n log n);linearithmic|What is the standard worst-case time complexity of merge sort?
+O(n^2);O(n²);O(n*n);quadratic|What is the worst-case time complexity of basic bubble sort?
+O(2^n);O(2ⁿ)|What is the order of growth of the number of subsets of an n-element set?
+@ Trees and graphs
+root;root node|What is the top node of a rooted tree called?
+leaf;leaf node|What is a tree node with no children called?
+edge|What is a single connection between two graph vertices called?
+BFS;breadth first search;breadth first traversal|Which search explores an unweighted graph level by level?
+DFS;depth first search;depth first traversal|Which search follows a branch as far as possible before backtracking?
+cycle|What is a closed path with no repeated vertices apart from the start and end called?
+# Data Analysis
+@ Statistics
+mean;arithmetic mean;average|Which measure is the sum of values divided by their count?
+median|Which measure is the middle value of an odd-sized sorted dataset?
+mode|Which measure is the most frequent value?
+range|Which measure equals the maximum minus the minimum?
+standard deviation|Which measure is the positive square root of a positive variance?
+IQR;interquartile range|Which measure equals the third quartile minus the first quartile?
+@ Charts
+scatter plot;scatterplot;scatter chart|Which chart displays paired numeric observations as individual points?
+histogram|Which plot groups a numeric distribution into adjacent bins?
+line chart;line graph;line plot|Which plot connects successive observations with segments to display a time trend?
+bar chart;bar graph;bar plot|Which chart uses separated rectangular bars to compare categories?
+box plot;boxplot;box and whisker plot|Which chart displays the median and quartiles using a box and whiskers?
+pie chart;pie|Which chart shows proportions using slices of a circle?
+@ pandas
+read_csv;pd.read_csv;pandas.read_csv|Which pandas function imports a comma-separated file?
+head|Which pandas method shows the first five rows by default?
+tail|Which pandas method shows the last five rows by default?
+dropna|Which pandas method removes rows containing missing data by default?
+fillna|Which pandas method replaces missing values with a supplied value?
+groupby|Which pandas method groups rows before applying an aggregation?
+@ Numerical reasoning
+6|What is the mean of 3, 6 and 9?
+7|What is the median of 1, 7 and 20?
+3|What is the mode of 1, 3, 3 and 4?
+8|What is the range of 2, 4 and 10?
+25;25%|What percentage of 80 is 20?
+10|How many rows remain if 2 duplicates are removed from 12 rows?
+# Software Engineering
+@ Requirements
+SRS;software requirements specification;software requirement specification|Which document formally records the software requirements and constraints?
+functional;functional requirement|What type of requirement specifies a behaviour such as submitting an exam?
+non-functional;non functional requirement;nonfunctional|What type of requirement sets a maximum response time?
+DFD;data flow diagram|Which diagram shows how data moves among processes, stores and external entities?
+decision table|Which tabular technique maps combinations of conditions to actions?
+use case;use case diagram|Which UML diagram shows actors and the goals they achieve through a system?
+@ Testing
+unit testing;unit test;unit|Which testing level checks an individual function in isolation?
+integration testing;integration test;integration|Which testing level checks interactions between connected modules?
+regression testing;regression test;regression|Which testing checks whether a change broke previously working features?
+boundary value analysis;BVA;boundary value testing|Which technique tests values at and immediately around input limits?
+equivalence partitioning;equivalence class partitioning;ECP|Which technique divides inputs into classes expected to behave alike?
+cyclomatic complexity;McCabe complexity|Which metric counts linearly independent paths in a control flow graph?
+@ Design and maintenance
+cohesion|Which property measures how strongly responsibilities within one module belong together?
+coupling|Which property measures dependencies between modules?
+corrective;corrective maintenance|Which maintenance type fixes a defect reported after release?
+adaptive;adaptive maintenance|Which maintenance type updates an application to work on a new operating system?
+perfective;perfective maintenance|Which maintenance type improves performance or usability after release?
+preventive;preventive maintenance|Which maintenance type reduces the likelihood of future faults?
+@ Planning
+critical path|Which path with the greatest total duration determines the earliest project finish in basic CPM?
+Gantt chart;Gantt|Which scheduling chart uses horizontal bars on a time axis?
+sprint|What is a fixed-length iteration in Scrum called?
+product backlog;backlog|What is the ordered list of work needed to improve the product in Scrum called?
+sprint retrospective;retrospective|Which Scrum event focuses on improving the team's way of working?
+waterfall;waterfall model|Which traditional model uses sequential stages such as requirements, design, coding and testing?
+# Machine Learning
+@ Tasks
+regression|Which learning task predicts a continuous numeric value?
+classification|Which learning task predicts a discrete class label?
+clustering|Which task groups similar observations without supplied labels?
+supervised;supervised learning|Which learning paradigm trains on examples paired with target answers?
+unsupervised;unsupervised learning|Which learning paradigm finds structure in unlabelled data?
+reinforcement learning;reinforcement|Which learning paradigm trains an agent using rewards from an environment?
+@ Data
+feature;input feature|What is an individual input variable used by a model called?
+label;target;target variable|What is the expected output of a supervised training example called?
+training set;training data;train set|Which split is used to fit model parameters?
+validation set;validation data;validation|Which separate split is used to tune hyperparameters before final testing?
+test set;test data;holdout test set|Which untouched split estimates performance after model selection?
+data leakage;leakage|What is the accidental use of information unavailable at prediction time called?
+@ Evaluation
+accuracy|Which metric is the fraction of all predictions that are correct?
+precision|Which metric measures the fraction of predicted positives that are correct?
+recall;sensitivity;true positive rate|Which metric measures the fraction of actual positives correctly identified?
+F1;F1 score;F1-score|Which metric is the harmonic mean of precision and recall?
+confusion matrix|Which table cross-tabulates actual and predicted classes?
+MAE;mean absolute error|Which metric averages the absolute differences between predictions and observed numbers?
+@ Training
+overfitting|What is fitting training noise at the expense of unseen performance called?
+underfitting|What is failing to capture clear patterns even on the training set called?
+epoch|What is one complete pass through the training set called?
+learning rate|Which hyperparameter scales the size of a gradient update?
+gradient descent|Which optimisation method moves parameters against the gradient of the loss?
+regularization;regularisation|What is adding a penalty for excessive model complexity called?

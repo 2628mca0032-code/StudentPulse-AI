@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudentPulse AI V4 · Start here</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f5f6fc;color:#1e2442;font:16px/1.58 "Segoe UI",Arial,sans-serif}
+main{max-width:960px;margin:auto;padding:30px 18px 50px}header{background:linear-gradient(115deg,#191d3b,#393472);color:#fff;border-radius:23px;padding:36px 7%}
+header span{color:#d3cffd;letter-spacing:2px;font-weight:700;font-size:13px}h1{font-size:clamp(28px,4vw,42px);letter-spacing:-1px;margin:14px 0 4px}header p{max-width:660px;color:#e0e3ff}
+h2{font-size:23px;letter-spacing:-.6px;line-height:1.25;margin:4px 0 16px}section{border:1px solid #dfe2f1;background:white;padding:27px 5%;border-radius:16px;margin-top:18px}
+li{margin-bottom:10px}ol{padding-left:25px}a{color:#5043c7;font-weight:600}code,pre{font-size:14px;font-family:Consolas,monospace}code{color:#3a3489;background:#f1f2ff;padding:2px 5px;border-radius:4px}
+pre{padding:18px 24px;background:#202842;border-radius:11px;color:#e7ebff;white-space:pre-wrap}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.links a{display:inline-block;background:#5548d4;color:white;padding:9px 18px;border-radius:8px;text-decoration:none}
+.links a+a{background:#e8f7f1;color:#0e6559}.row{padding:14px 0;border-bottom:1px solid #eceef6;display:grid;grid-template-columns:minmax(145px,1fr) 3fr;gap:16px}.row:last-child{border:none;padding-bottom:0}small{display:block;margin-top:16px;color:#525d77}p:last-child{margin-bottom:0}
+@media(max-width:620px){.row{grid-template-columns:1fr;gap:4px}}@media print{body{background:white;font-size:11pt}section{box-shadow:none}header,pre{background:white;color:#171d33;padding:4px}header p,header span{color:#333}li,.row,h2{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><span>STUDENTPULSE AI &nbsp; / &nbsp; V4</span><h1>Start here</h1>
+<p>Ek hi server se student aur admin dono dashboards chalte hain. Pehle setup karo, phir neeche diye links kholo.</p></header>
+<section><h2>1. Windows setup</h2>
+<ol>
+<li>Node.js 22 ya 24 aur npm installed hone chahiye. Purana server band karo. ZIP ko ek naye folder mein extract karo.</li>
+<li>V2 ya V3 ka private <code>server/.env</code> naye <code>server</code> folder mein copy karo. Purane accounts ke liye database ka naam same rakho. Naye setup ke liye <a href="README.md">README.md</a> dekho.</li>
+<li><strong>Start-StudentPulse.cmd</strong> par double-click karo. Pehli baar packages install hone ke liye internet chahiye. Terminal open rakho.</li>
+<li>Server start hone par apne role ka link kholo. Agar terminal mein doosra port hai to URL mein 5000 ki jagah woh port use karo.</li>
+</ol>
+<div class="links"><a href="http://localhost:5000/">Student sign in ↗</a><a href="http://localhost:5000/admin">Admin sign in ↗</a></div>
+<small>Manual start ke liye project folder mein terminal kholo.</small>
+<pre>cd server
+npm ci
+npm start</pre>
+<p>Admin role pehle se enabled hai to wahi ID use karo. Student view ke liye alag student account chahiye. Default admin password nahi hai.</p>
+</section>
+<section><h2>2. Student dashboard ka walkthrough</h2>
+<div class="row"><b>My profile</b><span>Current course, career goal aur skills save karo. Example ke liye Software Engineering aur Software Engineer select kar sakte ho.</span></div>
+<div class="row"><b>Assessments</b><span>10 courses mein se choose karo. 5 MCQs aur 5 short answers milenge. Refresh ya New set se fresh questions aayenge. Unsaved answers reset ho jayenge.</span></div>
+<div class="row"><b>Weekly check-in</b><span>Log study se is week ke topics add karo. Recent assessments aur completed roadmap steps bhi courses suggest karte hain. Select karke weekly test submit karo. Agla reminder 7 din baad aayega.</span></div>
+<div class="row"><b>Score &amp; analysis</b><span>Result mein correct answers, missed topics, 7-day action plan aur direct learning links milenge. Skill analysis mein recent tests ki bars select karke purana result dekh sakte ho.</span></div>
+<div class="row"><b>Compare courses</b><span>Software Engineering vs Data Analysis ya Software Engineer vs AI/ML Engineer compare karo. Dono mein common skills, naya content, sample project aur estimated hours dekho.</span></div>
+<div class="row"><b>Career roadmap</b><span>6 career paths available hain. Weekly study hours choose karo, resources padho, practice test do aur milestone complete mark karo. Last step se portfolio project banao.</span></div>
+<div class="row"><b>Projects</b><span>Start date aur deadline set karo. Task list customise karo. 5 mein se 2 tasks complete karne par 40% done aur 60% remaining dikhega. Purane project par Set a schedule use karo.</span></div>
+<div class="row"><b>Notifications</b><span>Bell mein weekly aur project reminders check karo. Browser alerts ke liye Enable alerts select karo. Server chalta rehna chahiye. SMS ya email setup ki zarurat nahi hai.</span></div>
+</section>
+<section><h2>3. Gemini aur browser alerts</h2>
+<p>Existing Gemini key sirf <code>server/.env</code> mein rakho. Private key chat ya frontend mein mat daalo. Nayi key tabhi chahiye jab working key available na ho.</p>
+<p>Admin dashboard mein neeche <b>Gemini connection → Test Gemini</b> se live configuration check kar sakte ho. Agar model unavailable hai, apne account ka supported model <code>GEMINI_MODEL</code> mein set karke server restart karo.</p>
+<p>Gemini active hone par AI question sets select kar sakte ho, result par automatic feedback aata hai aur Compare with AI ka option milta hai. Gemini unavailable hone par built-in practice aur analysis chalte hain.</p>
+<p>Browser push ke liye localhost ya HTTPS, supported browser aur permission chahiye. Server India time mein subah 9 se raat 9 ke beech har 15 minute due alerts check karta hai. Sign out karne se us device ke alerts band ho jaate hain.</p>
+</section>
+<section><h2>4. Admin dashboard</h2><p>Students search karo, profile edit karo, access suspend ya reactivate karo aur assessment results aur projects review karo. Export CSV filtered list download karta hai. Delete karne se account Trash mein jaata hai. Permanent delete ke liye email confirmation lagta hai.</p><p>Admin ke liye role database se verify hota hai. Saare setup steps, testing instructions aur limitations <a href="README.md">README.md</a> mein hain.</p></section>
+</main></body></html>
